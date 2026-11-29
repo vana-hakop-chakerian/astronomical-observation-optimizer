@@ -1,0 +1,17 @@
+method,start,result,iterations
+newton,0.0,FAILED: Derivative is zero; Newton's method cann,
+secant,0.0,diverged (root far away),26
+newton,1.0,correct root,6
+secant,1.0,correct root,8
+newton,2.0,correct root,5
+secant,2.0,correct root,7
+newton,3.0,correct root,5
+secant,3.0,correct root,5
+newton,5.0,correct root,5
+secant,5.0,correct root,6
+newton,7.0,correct root,5
+secant,7.0,correct root,6
+newton,9.0,correct root,5
+secant,9.0,correct root,6
+newton,11.0,correct root,8
+secant,11.0,other valid crossing (-3.769),8

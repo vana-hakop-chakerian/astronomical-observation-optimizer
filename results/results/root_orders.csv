@@ -1,0 +1,4 @@
+method,order_or_type,error_factor_per_iteration
+bisection,linear,0.502
+newton,1.9956749556955944,
+secant,1.6171681652606336,
